@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.python.org/project/asn1crypto/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-asn1crypto",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-asn1crypto"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.5.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "8158ec409b1b6d0266cd553bd29317f0baf77b79f4564bd239dcac3e8d298eb6"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "55ac18c1e352a16f0fc56ed5c19ffbba7783faf9fd4ad7581a5cd189f3035605"
+        }
+      ],
+      "purl": "pkg:rpm/python3-asn1crypto@1.5.1-1",
+      "type": "library",
+      "version": "1.5.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "13ae38502be632115abf8a24cbe5f4da52e3b5231990aff31123c805306ccb9c"
+        }
+      ],
+      "name": "asn1crypto-1.5.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://files.pythonhosted.org/packages/source/a/asn1crypto/asn1crypto-1.5.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "asn1crypto-1.5.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "asn1crypto",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-asn1crypto"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-asn1crypto"
+        }
+      ],
+      "purl": "pkg:pypi/asn1crypto@1.5.1",
+      "type": "library",
+      "version": "1.5.1"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.python.org/project/asn1crypto/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-asn1crypto",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-asn1crypto"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.5.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "8158ec409b1b6d0266cd553bd29317f0baf77b79f4564bd239dcac3e8d298eb6"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "55ac18c1e352a16f0fc56ed5c19ffbba7783faf9fd4ad7581a5cd189f3035605"
+        }
+      ],
+      "purl": "pkg:rpm/python3-asn1crypto@1.5.1-1",
+      "type": "library",
+      "version": "1.5.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "asn1crypto-1.5.1.tar.gz",
+      "gost12": "6d5b49d8dec1649275e3e0a923d6f30ae28ecbb8d9214209f0ea4aaeb689104b",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "asn1crypto-1.5.1.tar.gz",
+      "remote_url": "https://files.pythonhosted.org/packages/source/a/asn1crypto/asn1crypto-1.5.1.tar.gz",
+      "sha256": "13ae38502be632115abf8a24cbe5f4da52e3b5231990aff31123c805306ccb9c",
+      "size": 121080,
+      "token": "https://files.pythonhosted.org/packages/source/a/asn1crypto/asn1crypto-1.5.1.tar.gz",
+      "wanted": "asn1crypto-1.5.1.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-asn1crypto",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.5.1-1",
+    "name": "python3-asn1crypto",
+    "release": "1",
+    "version": "1.5.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-asn1crypto.spec",
+    "gost12": "8c9afdfd002412e8e55044aa0f881cdb0440071530580d870416a7353a543ec5",
+    "preprocessed_sha256": "64d70250ce1197cc83213fdae00695ccdc8aabb1031b66cbb3be4a07cb1cdd13",
+    "sha256": "8158ec409b1b6d0266cd553bd29317f0baf77b79f4564bd239dcac3e8d298eb6"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-asn1crypto:python3-asn1crypto:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-devel",
+      "python3-setuptools",
+      "python3-wheel"
+    ],
+    "Requires": [
+      "python3"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/asn1crypto@1.5.1",
+    "purl_rpm": "pkg:rpm/python3-asn1crypto@1.5.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "asn1crypto",
+      "version": "1.5.1"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "55ac18c1e352a16f0fc56ed5c19ffbba7783faf9fd4ad7581a5cd189f3035605",
+  "metadata_format": 2,
+  "package_dir": "python3-asn1crypto",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-asn1crypto.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "asn1crypto-1.5.1.tar.gz",
+        "gost12": "6d5b49d8dec1649275e3e0a923d6f30ae28ecbb8d9214209f0ea4aaeb689104b",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "asn1crypto-1.5.1.tar.gz",
+        "remote_url": "https://files.pythonhosted.org/packages/source/a/asn1crypto/asn1crypto-1.5.1.tar.gz",
+        "sha256": "13ae38502be632115abf8a24cbe5f4da52e3b5231990aff31123c805306ccb9c",
+        "size": 121080,
+        "token": "https://files.pythonhosted.org/packages/source/a/asn1crypto/asn1crypto-1.5.1.tar.gz",
+        "wanted": "asn1crypto-1.5.1.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.5.1-1",
+    "gost12": "8c9afdfd002412e8e55044aa0f881cdb0440071530580d870416a7353a543ec5",
+    "license": "MIT",
+    "name_tag": "python3-asn1crypto",
+    "preprocessed_sha256": "64d70250ce1197cc83213fdae00695ccdc8aabb1031b66cbb3be4a07cb1cdd13",
+    "release": "1",
+    "sha256": "8158ec409b1b6d0266cd553bd29317f0baf77b79f4564bd239dcac3e8d298eb6",
+    "summary": "Library for working with ASN.1 and DER in Python",
+    "url": "https://pypi.python.org/project/asn1crypto/",
+    "version": "1.5.1"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "files.pythonhosted.org",
+      "pypi.python.org"
+    ]
+  }
+}
